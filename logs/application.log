@@ -1,0 +1,47 @@
+2026-05-25T22:44:57.227+07:00  INFO 22624 --- [Ex03] [Test worker] springboot.ex03.Ex03ApplicationTests     : Starting Ex03ApplicationTests using Java 17.0.18 with PID 22624 (started by OS in C:\Users\OS\Desktop\IT211_JWS\Session10\Ex03)
+2026-05-25T22:44:57.229+07:00  INFO 22624 --- [Ex03] [Test worker] springboot.ex03.Ex03ApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T22:44:57.712+07:00  INFO 22624 --- [Ex03] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T22:44:57.730+07:00  INFO 22624 --- [Ex03] [Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 JPA repository interfaces.
+2026-05-25T22:44:58.057+07:00  INFO 22624 --- [Ex03] [Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-25T22:44:58.114+07:00  INFO 22624 --- [Ex03] [Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-05-25T22:44:58.148+07:00  INFO 22624 --- [Ex03] [Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-25T22:44:58.388+07:00  INFO 22624 --- [Ex03] [Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T22:44:58.412+07:00  INFO 22624 --- [Ex03] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T22:44:58.655+07:00  INFO 22624 --- [Ex03] [Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4d065e1a
+2026-05-25T22:44:58.657+07:00  INFO 22624 --- [Ex03] [Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T22:44:58.697+07:00  WARN 22624 --- [Ex03] [Test worker] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T22:44:58.931+07:00  INFO 22624 --- [Ex03] [Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T22:44:58.938+07:00  INFO 22624 --- [Ex03] [Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T22:44:59.059+07:00  WARN 22624 --- [Ex03] [Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T22:44:59.394+07:00  INFO 22624 --- [Ex03] [Test worker] springboot.ex03.Ex03ApplicationTests     : Started Ex03ApplicationTests in 2.349 seconds (process running for 3.232)
+2026-05-25T22:44:59.828+07:00  INFO 22624 --- [Ex03] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T22:44:59.829+07:00  INFO 22624 --- [Ex03] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T22:44:59.836+07:00  INFO 22624 --- [Ex03] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-25T22:45:35.640+07:00  INFO 31548 --- [Ex03] [restartedMain] springboot.ex03.Ex03Application          : Starting Ex03Application using Java 17.0.18 with PID 31548 (C:\Users\OS\Desktop\IT211_JWS\Session10\Ex03\build\classes\java\main started by OS in C:\Users\OS\Desktop\IT211_JWS\Session10\Ex03)
+2026-05-25T22:45:35.641+07:00  INFO 31548 --- [Ex03] [restartedMain] springboot.ex03.Ex03Application          : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T22:45:35.685+07:00  INFO 31548 --- [Ex03] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25T22:45:35.685+07:00  INFO 31548 --- [Ex03] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25T22:45:36.113+07:00  INFO 31548 --- [Ex03] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T22:45:36.125+07:00  INFO 31548 --- [Ex03] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 JPA repository interfaces.
+2026-05-25T22:45:36.396+07:00  INFO 31548 --- [Ex03] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-25T22:45:36.404+07:00  INFO 31548 --- [Ex03] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T22:45:36.404+07:00  INFO 31548 --- [Ex03] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-05-25T22:45:36.437+07:00  INFO 31548 --- [Ex03] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-25T22:45:36.437+07:00  INFO 31548 --- [Ex03] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 751 ms
+2026-05-25T22:45:36.512+07:00  INFO 31548 --- [Ex03] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-25T22:45:36.541+07:00  INFO 31548 --- [Ex03] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-05-25T22:45:36.560+07:00  INFO 31548 --- [Ex03] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-25T22:45:36.740+07:00  INFO 31548 --- [Ex03] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T22:45:36.756+07:00  INFO 31548 --- [Ex03] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T22:45:36.914+07:00  INFO 31548 --- [Ex03] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7b3d96f
+2026-05-25T22:45:36.916+07:00  INFO 31548 --- [Ex03] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T22:45:36.945+07:00  WARN 31548 --- [Ex03] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-25T22:45:37.135+07:00  INFO 31548 --- [Ex03] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T22:45:37.138+07:00  INFO 31548 --- [Ex03] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T22:45:37.169+07:00  WARN 31548 --- [Ex03] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T22:45:37.359+07:00  INFO 31548 --- [Ex03] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-05-25T22:45:37.380+07:00  INFO 31548 --- [Ex03] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T22:45:37.385+07:00  INFO 31548 --- [Ex03] [restartedMain] springboot.ex03.Ex03Application          : Started Ex03Application in 2.025 seconds (process running for 2.412)
+2026-05-25T22:45:50.691+07:00  INFO 31548 --- [Ex03] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T22:45:50.692+07:00  INFO 31548 --- [Ex03] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T22:45:50.697+07:00  INFO 31548 --- [Ex03] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
